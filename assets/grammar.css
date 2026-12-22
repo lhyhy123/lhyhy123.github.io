@@ -141,13 +141,7 @@
   .word-pop .wp-lemma{color:#9a9a9a;font-size:11.5px;margin-bottom:2px}
   .word-pop .wp-ipa{color:#9a9a9a;font-family:"Times New Roman",serif;font-size:12px;margin-bottom:4px}
   .word-pop .wp-def{color:#3c3c3c}
-  .en-compare{margin:18px 0 0;padding:12px 14px;border:1px dashed #e3e3e3;border-radius:10px;background:#fcfcfc}
-  .en-compare h3{margin:0 0 8px;font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:.06em}
-  .en-compare .tbl-wrap{margin:0}
-  .en-compare .tbl{font-size:13.5px}
-  .en-compare .en-pair{margin:0 0 10px;font-size:13.5px;line-height:1.95;color:#2f2f2f}
-  .en-compare .en-pair b{display:inline-block;min-width:64px;color:var(--accent);font-size:11px;letter-spacing:.06em;vertical-align:1px}
-  .en-compare .en-note{margin:0;font-size:13px;line-height:1.85;color:#555}
+
   .trans{
     border-top:1px solid #ececec; margin:2px 6px 0; padding:8px 4px 7px;
     color:var(--grey); font-size:13.5px; line-height:1.7;
