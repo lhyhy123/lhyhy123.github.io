@@ -31,3 +31,4 @@
 .pagefind-ui__result-title{font-size:15px}
 .pagefind-ui__result-excerpt{font-size:13px}
 @media (max-width:900px){.header-search{display:none}}
+@media (max-width:900px){.topbar .right{display:none}}

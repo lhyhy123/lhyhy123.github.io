@@ -203,7 +203,7 @@
   .toTop{position:fixed;right:24px;bottom:24px;z-index:60;width:44px;height:44px;border:1px solid #dedede;border-radius:11px;background:#fff;color:#6d6d6d;font-size:18px;line-height:1;cursor:pointer;box-shadow:0 2px 8px #13131312;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .16s,transform .16s}
   .toTop[data-on="true"]{opacity:1;pointer-events:auto;transform:none}
   @media(max-width:900px){
-    .topnav{overflow-x:auto;white-space:nowrap;max-width:calc(100vw - 220px)}
+    .topnav{flex:1;min-width:0;overflow-x:auto;white-space:nowrap}
     .topbar .right{display:none}
   }
   @media print{
